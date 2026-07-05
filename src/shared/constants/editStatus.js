@@ -1,0 +1,33 @@
+export const EDIT_STATUS = Object.freeze({
+  DRAFT: 'DRAFT',
+  ASSIGNED: 'ASSIGNED',
+  FIELD_SUBMITTED: 'FIELD_SUBMITTED',
+  PENDING_APPROVAL: 'PENDING_APPROVAL',
+  APPROVED: 'APPROVED',
+  PUBLISHED: 'PUBLISHED',
+  REJECTED: 'REJECTED',
+});
+
+export const EDIT_STATUS_LABEL = Object.freeze({
+  [EDIT_STATUS.DRAFT]: 'Draft',
+  [EDIT_STATUS.ASSIGNED]: 'Assigned to Operator',
+  [EDIT_STATUS.FIELD_SUBMITTED]: 'Field Submitted',
+  [EDIT_STATUS.PENDING_APPROVAL]: 'Pending Approval',
+  [EDIT_STATUS.APPROVED]: 'Approved',
+  [EDIT_STATUS.PUBLISHED]: 'Published',
+  [EDIT_STATUS.REJECTED]: 'Rejected',
+});
+
+export const EDIT_STATUS_INTENT = Object.freeze({
+  [EDIT_STATUS.DRAFT]: 'neutral',
+  [EDIT_STATUS.ASSIGNED]: 'info',
+  [EDIT_STATUS.FIELD_SUBMITTED]: 'info',
+  [EDIT_STATUS.PENDING_APPROVAL]: 'warning',
+  [EDIT_STATUS.APPROVED]: 'success',
+  [EDIT_STATUS.PUBLISHED]: 'success',
+  [EDIT_STATUS.REJECTED]: 'danger',
+});
+
+export const TERMINAL_EDIT_STATUSES = Object.freeze([EDIT_STATUS.PUBLISHED]);
+
+export const EDITABLE_EDIT_STATUSES = Object.freeze([EDIT_STATUS.DRAFT, EDIT_STATUS.REJECTED]);

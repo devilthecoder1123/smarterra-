@@ -1,0 +1,21 @@
+export const WORKSPACE_MODE = Object.freeze({
+  SELECT: 'SELECT',
+  ADD_JUNCTION: 'ADD_JUNCTION',
+  ADD_RESERVOIR: 'ADD_RESERVOIR',
+  ADD_TANK: 'ADD_TANK',
+  ADD_VALVE: 'ADD_VALVE',
+  CONNECT_PIPE: 'CONNECT_PIPE',
+  SPLIT_PIPE: 'SPLIT_PIPE',
+});
+
+export const LAYER_VIEW = Object.freeze({
+  PUBLISHED: 'PUBLISHED',
+  PROPOSED: 'PROPOSED',
+});
+
+export const ADD_MODE_TO_TYPE = Object.freeze({
+  [WORKSPACE_MODE.ADD_JUNCTION]: 'junction',
+  [WORKSPACE_MODE.ADD_RESERVOIR]: 'reservoir',
+  [WORKSPACE_MODE.ADD_TANK]: 'tank',
+  [WORKSPACE_MODE.ADD_VALVE]: 'valve',
+});
