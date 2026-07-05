@@ -23,7 +23,7 @@ export function TopBar() {
   return (
     <header className="flex items-center justify-between gap-4 bg-slate-900 px-5 text-white">
       <div className="flex items-center gap-2 font-semibold tracking-wide">
-        <span className="h-[22px] w-[22px] rounded-md bg-gradient-to-br from-sky-400 to-accent" />
+        <span className="h-[22px] w-[22px] rounded-md bg-gradient-to-br from-teal-400 to-teal-700" />
         SmartTerra
       </div>
       {user && (

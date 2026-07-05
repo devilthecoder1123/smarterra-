@@ -45,7 +45,7 @@ export function FieldForm({ edit, onSubmitted }) {
   return (
     <Panel title="Submit Field Form">
       <form className="flex flex-col gap-2" onSubmit={submit}>
-        <div className="rounded-md bg-sky-50 px-3 py-2 text-xs text-sky-700">
+        <div className="rounded-md bg-accent-soft px-3 py-2 text-xs text-accent-hover">
           {task?.instruction}
         </div>
 

@@ -21,7 +21,7 @@ export function LoginPage() {
     <div className="flex min-h-full items-center justify-center bg-slate-900 p-6">
       <div className="flex w-full max-w-lg flex-col gap-4 rounded-xl bg-white p-8 shadow-pop">
         <div className="flex items-center gap-3">
-          <span className="h-6 w-6 rounded-md bg-gradient-to-br from-sky-400 to-accent" />
+          <span className="h-6 w-6 rounded-md bg-gradient-to-br from-teal-400 to-teal-700" />
           <div>
             <h1 className="text-xl font-semibold">SmartTerra</h1>
             <p className="text-slate-500">Water Network Editor — Governance &amp; Approval</p>

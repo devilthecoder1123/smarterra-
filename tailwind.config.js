@@ -1,5 +1,5 @@
 export default {
-  content: ['./index.html', './src*.{js,jsx}'],
+  content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
     extend: {
       colors: {
@@ -13,9 +13,9 @@ export default {
           strong: '#cbd5e1',
         },
         accent: {
-          DEFAULT: '#4f46e5',
-          hover: '#4338ca',
-          soft: '#eef2ff',
+          DEFAULT: '#0f766e',
+          hover: '#115e59',
+          soft: '#f0fdfa',
         },
       },
       fontSize: {

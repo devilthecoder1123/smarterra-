@@ -6,7 +6,7 @@ const AUTO_DISMISS_MS = 4000;
 const INTENT_STYLES = {
   success: 'bg-emerald-600',
   danger: 'bg-red-600',
-  info: 'bg-sky-600',
+  info: 'bg-teal-600',
 };
 
 function Toast({ toast, onDismiss }) {

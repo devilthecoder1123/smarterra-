@@ -21,7 +21,7 @@ const MODE_HINT = {
   [WORKSPACE_MODE.SPLIT_PIPE]: 'Click a pipe to insert a junction and split it.',
 };
 
-const banner = 'rounded-md bg-sky-50 px-3 py-2 text-xs text-sky-700';
+const banner = 'rounded-md bg-accent-soft px-3 py-2 text-xs text-accent-hover';
 
 export function EditorToolbar({
   mode,
